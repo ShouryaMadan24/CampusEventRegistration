@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --ec-bg: #f7f4ee;
+  --ec-surface: #fffdf8;
+  --ec-surface-soft: #f2ece2;
+  --ec-border: #dacdbd;
+  --ec-border-strong: #cab69f;
+  --ec-text: #1f2937;
+  --ec-heading: #1b3a57;
+  --ec-muted: #697586;
+  --ec-primary: #1b3a57;
+  --ec-primary-strong: #12283d;
+  --ec-accent: #d97706;
+  --ec-accent-soft: #fff1dc;
+  --ec-success: #2f6b4f;
+  --ec-danger: #b42318;
+  --ec-shadow: 0 14px 30px rgba(37, 26, 12, 0.08);
+
+  font-family: "Manrope", "Segoe UI", Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ec-text);
+  background-color: var(--ec-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--ec-bg);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Fraunces", Georgia, serif;
+  color: var(--ec-heading);
+}
+
+#root {
+  min-height: 100vh;
+}
